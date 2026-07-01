@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6j0545/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0545/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說救面然餓鬼陀羅尼神呪經
+  identifiers:
+    krp: KR6j0545
+    cbeta: T21n1314
+    cbeta_old_id: T21n1314
+    authorityid: CA0001883
+    json_key: T1314
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1314.xml
+    old_id: T21n1314
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0545_000-T.yaml, hash: 'sha256:19022d907b2e7aeaed124b7b46b75b228314e5ef0fa1130b45b1db7e96ed36ca'}
+  - {seq: 1, filename: KR6j0545_001-T.yaml, hash: 'sha256:524662c764f1e2ed2663b1fa3bfdc5f73ad9273b45367c1667411a16dcc31a47'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0545_000-T.markers.yaml, hash: 'sha256:f2dce954ac094fc13b103329514188078d01a971ac256f3f5f518b26cc86c055'}
+  - {seq: 1, role: markers, filename: assets/KR6j0545_001-T.markers.yaml, hash: 'sha256:1807cfb5b323bb7f925cc97fce795f95b002c67e75ccf43cf78677e5a046d8a9'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0545_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1102
+  label: '佛說救面然餓鬼陀羅尼神呪經
+
+    一卷'
+  type: juan
+  level: 1
+hash: sha256:3da6a801f99bc32c883b2a25a2ea5c5b5c11ee73fa0bb8524f5e08479a159fc0

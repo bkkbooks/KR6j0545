@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0545/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說救面然餓鬼陀羅尼神呪經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1314.xml
+    old_id: T21n1314
+hash: sha256:19022d907b2e7aeaed124b7b46b75b228314e5ef0fa1130b45b1db7e96ed36ca
